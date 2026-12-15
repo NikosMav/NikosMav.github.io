@@ -18,7 +18,7 @@ export const projects = [
     title: "Lope",
     eyebrow: "AI startup · Co-founder, part-time · Oct 2025—Sep 2026",
     description:
-      "Recruiter-first AI workspace that turns role briefs and candidate evidence into ranked, explainable shortlists. Used in production by recruiting agencies.",
+      "Recruiter-first AI workspace that turns role briefs and candidate evidence into ranked, explainable shortlists. Used in production by recruiting agencies as design partners, until the pause in Sep 2026.",
     tags: ["Applied AI", "Retrieval", "Full-stack"],
     href: "https://nikosmav.github.io/lope-case-study/",
     linkLabel: "Case study",
@@ -91,7 +91,7 @@ export const experience = [
     points: [
       "Built the retrieval stack: hybrid search on Milvus, rank fusion, and RAG with verified citations.",
       "Owned the production architecture: Next.js, TypeScript, PostgreSQL with row-level security, and CI.",
-      "In production with recruiting agencies; 98.7% enrichment success across ~3,000 profiles.",
+      "Ran in production with recruiting agencies as design partners until the pause in Sep 2026; 98.7% enrichment success across ~3,000 profiles.",
     ],
   },
   {
