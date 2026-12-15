@@ -9,7 +9,7 @@ export const profile = {
   availability: "EU citizen · Open to relocation to Germany · Military service completed",
   cv: "/assets/cv/Nikos-Mavrapidis-CV.pdf",
   summary:
-    "Software engineer with nearly three years across embedded networking, industrial software, and satellite Earth Observation; part-time co-founder of an AI recruitment startup (2025–2026). Focused on reliable systems, retrieval, and applied AI.",
+    "Software engineer with three years across embedded networking, industrial software, and satellite Earth Observation; part-time co-founder of an AI recruitment startup (2025–2026). Focused on reliable systems, retrieval, and applied AI.",
 };
 
 export const projects = [
@@ -82,6 +82,7 @@ export const experience = [
     context: "SoftCom International",
     points: [
       "Robot Framework UI and REST automation across four modules; Jenkins and Gradle/Maven builds.",
+      "Led a critical memory-leak investigation from profiling to fix and regression tests.",
     ],
   },
   {
@@ -100,7 +101,6 @@ export const experience = [
     context: "SoftCom International",
     points: [
       "Delivered a backend and front-end module extension and modernised legacy modules.",
-      "Led a critical memory-leak investigation from profiling to fix and regression tests.",
     ],
   },
   {
@@ -109,7 +109,7 @@ export const experience = [
     context: "SoftCom International · telecom client",
     points: [
       "Built carrier-grade embedded Linux networking software in C/C++ on an IP/MPLS routing platform.",
-      "Delivered Hitless Software Upgrades, cutting upgrade downtime from hundreds of milliseconds to zero.",
+      "Delivered Hitless Software Upgrades, cutting upgrade traffic loss from hundreds of milliseconds to near zero.",
       "Integrated a third-party routing stack; validated control and data planes with Wireshark and Spirent.",
     ],
   },
