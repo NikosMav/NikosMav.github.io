@@ -87,7 +87,7 @@ export const experience = [
   {
     period: "Oct 2025—Sep 2026",
     role: "Co-founder",
-    context: "Lope · AI recruitment startup · part-time, alongside SoftCom",
+    context: "Lope · AI recruitment startup · part-time",
     points: [
       "Built the retrieval stack: hybrid search on Milvus, rank fusion, and RAG with verified citations.",
       "Owned the production architecture: Next.js, TypeScript, PostgreSQL with row-level security, and CI.",
