@@ -6,7 +6,7 @@ export const profile = {
   website: "https://nikosmav.github.io",
   github: "https://github.com/NikosMav",
   linkedin: "https://www.linkedin.com/in/nikolaos-mavrapidis",
-  availability: "EU citizen · Open to relocation to Germany · Military service completed",
+  availability: "EU citizen · Military service completed",
   cv: "/assets/cv/Nikos-Mavrapidis-CV.pdf",
   summary:
     "Software engineer with three years across embedded networking, industrial software, and satellite Earth Observation; part-time co-founder of an AI recruitment startup (2025–2026). Focused on reliable systems, retrieval, and applied AI.",
